@@ -2,6 +2,8 @@
 
 Converts YouTube videos of talks/conferences/panels into an HTML page that you can read, with text on the right and framegrabs on the left.
 
+<img width="1572" height="1023" alt="Screenshot 2025-11-22 at 11 13 15 PM" src="https://github.com/user-attachments/assets/4cf6c290-b4ae-467d-8429-25e412876774" />
+
 ## Prerequisites
 
 You'll need the following installed on your system:
